@@ -22,7 +22,7 @@ const router = createRouter({
     {
       path: '/login',
       name: 'login',
-      component: Login,
+      component: Login2,
     },
     {
       path: '/posts',
@@ -38,11 +38,6 @@ const router = createRouter({
       path: '/tes',
       name: 'tes',
       component: Tes,
-    },
-    {
-      path: '/login2',
-      name: 'login2',
-      component: Login2,
     },
   ],
 });
