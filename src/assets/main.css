@@ -1,3 +1,9 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+   .active {
+      @apply bg-emerald-900 text-white rounded-2xl;
+   }
+}

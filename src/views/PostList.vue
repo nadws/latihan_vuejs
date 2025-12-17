@@ -162,20 +162,5 @@
 
   const loader = ref(null);
 
-  const animateLoader = () => {
-    gsap.fromTo(
-      loader.value.querySelectorAll('.dot'),
-      { y: 0, opacity: 0.3 },
-      {
-        y: -8,
-        opacity: 1,
-        stagger: 0.15,
-        repeat: -1,
-        yoyo: true,
-        ease: 'power1.inOut',
-      }
-    );
-  };
-
   onMounted(fetchPosts);
 </script>
