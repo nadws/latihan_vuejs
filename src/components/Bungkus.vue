@@ -4,10 +4,7 @@
     <div class="p-4">
       <nav class="flex justify-center items-center gap-6 p-4 border-2">
         <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
-        <RouterLink to="/login">Login</RouterLink>
         <RouterLink to="/posts">Post</RouterLink>
-        <RouterLink to="/tes">Tes</RouterLink>
       </nav>
     </div>
   </header>

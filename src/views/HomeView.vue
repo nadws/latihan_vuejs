@@ -1,9 +1,11 @@
 <script setup>
-import TheWelcome from '../components/TheWelcome.vue'
+  import Bungkus from '@/components/Bungkus.vue';
+  import TheWelcome from '../components/TheWelcome.vue';
+  import MainLayout from '@/components/template/MainLayout.vue';
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <MainLayout>
+    <h5>Home</h5>
+  </MainLayout>
 </template>

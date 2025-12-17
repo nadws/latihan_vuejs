@@ -4,11 +4,11 @@
   }
 </style>
 <template>
-  <Bungkus title="Data Post">
+  <MainLayout>
     <div class="overflow-x-auto">
-      <button v-if="auth.can('create post')" class="bg-blue-500 text-white px-4 py-2 mb-4">
-        <RouterLink to="/posts/create">Tambah Post</RouterLink>
-      </button>
+      <Button v-if="auth.can('create post')" class="bg-blue-500 text-white px-4 py-2 mb-4">
+        <RouterLink to="/posts/create">Tambah Data</RouterLink>
+      </Button>
       <input
         v-model="search"
         @input="handleSearch"
@@ -86,7 +86,7 @@
         Next
       </button>
     </div>
-  </Bungkus>
+  </MainLayout>
 </template>
 
 <script setup>
@@ -96,6 +96,8 @@
 
   import Bungkus from '../components/Bungkus.vue';
   import gsap from 'gsap';
+  import MainLayout from '@/components/template/MainLayout.vue';
+  import Button from '@/components/Button.vue';
 
   const auth = useAuthStore();
 

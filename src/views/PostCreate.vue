@@ -1,5 +1,5 @@
 <template>
-  <div class="p-4">
+  <MainLayout>
     <h1 class="text-xl mb-4">Tambah Post</h1>
 
     <form @submit.prevent="submit">
@@ -7,9 +7,12 @@
 
       <textarea v-model="content" placeholder="Isi" class="border p-2 mb-2 w-full"></textarea>
 
-      <SubmitButton class="mt-4" label="Simpan"></SubmitButton>
+      <SubmitButton
+        class="mt-4 w-lg bg-[#146b6a] text-white font-semibold"
+        label="Simpan"
+      ></SubmitButton>
     </form>
-  </div>
+  </MainLayout>
 </template>
 
 <script setup>
@@ -17,6 +20,7 @@
   import api from '../services/api';
   import { useRouter } from 'vue-router';
   import SubmitButton from '@/components/SubmitButton.vue';
+  import MainLayout from '@/components/template/MainLayout.vue';
 
   const title = ref('');
   const content = ref('');
