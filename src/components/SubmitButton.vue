@@ -1,6 +1,10 @@
 <template>
-  <button ref="btn" @click="submit" class="btn relative overflow-hidden px-8 py-3 rounded-lg">
-    <span class="label">{{ label }}</span>
+  <button
+    ref="btn"
+    @click="submit"
+    class="btn relative overflow-hidden lg:px-8 lg:py-3 px-4 py-2 rounded-lg"
+  >
+    <span class="label lg:text-lg text-sm">{{ label }}</span>
 
     <!-- spinner -->
     <span class="spinner absolute inset-0 flex items-center justify-center opacity-0"> ⏳ </span>
